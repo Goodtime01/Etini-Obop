@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Etini & Obop 💖</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: cursive, sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fecfef, #ffe6f0);
+    color: #7a1f3d;
+    padding: 20px;
+  }
+  h1 { font-size: 2.2rem; margin-bottom: 10px; }
+  p { font-size: 1.1rem; max-width: 500px; }
+  .hearts { font-size: 2rem; animation: beat 1s infinite; }
+  @keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+  button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px;
+    background: #e63967;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  #message { margin-top: 20px; font-size: 1.2rem; display: none; }
+</style>
+</head>
+<body>
+  <div class="hearts">💖💘💖</div>
+  <h1>Etini & Obop</h1>
+  <p>A little corner of the internet made with love.</p>
+  <button onclick="showLove()">Click me 💌</button>
+  <div id="message">You are my favorite person. Forever. ❤️</div>
+
+<script>
+  function showLove() {
+    document.getElementById('message').style.display = 'block';
+  }
+</script>
+</body>
+</html>
