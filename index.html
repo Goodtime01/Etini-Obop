@@ -3,53 +3,176 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Etini & Obop 💖</title>
+<title>Etini Obop — Writer & Web Developer</title>
 <style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    margin: 0;
-    min-height: 100vh;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+    padding: 24px;
+  }
+  .container { max-width: 760px; margin: 0 auto; }
+  header {
+    padding: 40px 0 28px;
+    border-bottom: 1px solid #1e293b;
     display: flex;
-    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    text-align: center;
-    font-family: cursive, sans-serif;
-    background: linear-gradient(135deg, #ff9a9e, #fecfef, #ffe6f0);
-    color: #7a1f3d;
-    padding: 20px;
+    gap: 18px;
+    flex-wrap: wrap;
   }
-  h1 { font-size: 2.2rem; margin-bottom: 10px; }
-  p { font-size: 1.1rem; max-width: 500px; }
-  .hearts { font-size: 2rem; animation: beat 1s infinite; }
-  @keyframes beat {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.2); }
+  .avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #38bdf8;
   }
-  button {
-    margin-top: 20px;
-    padding: 12px 24px;
-    border: none;
-    border-radius: 30px;
-    background: #e63967;
-    color: white;
-    font-size: 1rem;
+  h1 { font-size: 2rem; margin-bottom: 4px; }
+  .subtitle { color: #38bdf8; font-size: 1.05rem; font-weight: 500; }
+  .location { color: #94a3b8; font-size: 0.9rem; margin-top: 2px; }
+  .tagline {
+    margin-top: 14px;
+    color: #cbd5e1;
+    font-style: italic;
+    width: 100%;
+  }
+  section { padding: 28px 0; border-bottom: 1px solid #1e293b; }
+  h2 { font-size: 1.25rem; margin-bottom: 14px; color: #38bdf8; }
+  h3.subhead { font-size: 0.95rem; color: #94a3b8; margin: 12px 0 8px; text-transform: uppercase; letter-spacing: 0.05em; }
+  p { color: #cbd5e1; margin-bottom: 10px; }
+  .grid { display: grid; gap: 14px; }
+  .card {
+    background: #1e293b;
+    padding: 18px;
+    border-radius: 10px;
+  }
+  .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .card p { font-size: 0.95rem; margin: 0 0 10px 0; }
+  .card a { display: inline-block; margin-top: 4px; font-size: 0.9rem; color: #38bdf8; }
+  a { color: #38bdf8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .skill-tag {
+    background: #1e293b;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+  }
+  details {
+    background: #1e293b;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+  summary {
     cursor: pointer;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    color: #38bdf8;
+    font-weight: 500;
+    font-size: 0.95rem;
   }
-  #message { margin-top: 20px; font-size: 1.2rem; display: none; }
+  details p { margin-top: 10px; font-size: 0.92rem; color: #cbd5e1; }
+  .contact-line { margin-bottom: 8px; }
+  footer { padding: 28px 0; color: #64748b; font-size: 0.9rem; }
 </style>
 </head>
 <body>
-  <div class="hearts">💖💘💖</div>
-  <h1>Etini & Obop</h1>
-  <p>A little corner of the internet made with love.</p>
-  <button onclick="showLove()">Click me 💌</button>
-  <div id="message">You are my favorite person. Forever. ❤️</div>
+  <div class="container">
+    <header>
+      <img src="profile.jpg" alt="Etini Obop" class="avatar">
+      <div>
+        <h1>Etini Obop</h1>
+        <p class="subtitle">Writer & Web Developer</p>
+        <p class="location">Uyo, Nigeria</p>
+      </div>
+      <p class="tagline">“I believe in the power of words — in stories or codes, to build bridges across disciplines.”</p>
+    </header>
 
-<script>
-  function showLove() {
-    document.getElementById('message').style.display = 'block';
-  }
-</script>
+    <section>
+      <h2>About</h2>
+      <p>I write clear, engaging content and build clean, functional websites. I combine storytelling with code to create work that reads well and works well.</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+
+      <h3 class="subhead">Web Development</h3>
+      <div class="skills">
+        <span class="skill-tag">HTML5</span>
+        <span class="skill-tag">CSS3</span>
+        <span class="skill-tag">JavaScript (ES6+)</span>
+        <span class="skill-tag">React.js</span>
+        <span class="skill-tag">Next.js</span>
+        <span class="skill-tag">Tailwind CSS</span>
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">REST APIs</span>
+        <span class="skill-tag">Git & GitHub</span>
+        <span class="skill-tag">Responsive Design</span>
+        <span class="skill-tag">Vercel / Netlify / Render</span>
+      </div>
+
+      <h3 class="subhead">Writing & Content</h3>
+      <div class="skills">
+        <span class="skill-tag">Fiction & Speculative Storytelling</span>
+        <span class="skill-tag">Long-form Narrative</span>
+        <span class="skill-tag">Copywriting</span>
+        <span class="skill-tag">Content Strategy</span>
+        <span class="skill-tag">Editing & Proofreading</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Web Development</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Hustler Tools</h3>
+          <p>A suite of 49+ fast, mobile-friendly everyday tools—PDF converters, AI writing helpers, image tools, invoice generators, WhatsApp utilities, and more—built for phones and slow networks.</p>
+          <a href="https://hustler-tools.onrender.com" target="_blank" rel="noopener">View live site →</a>
+        </div>
+        <div class="card">
+          <h3>Annie's World</h3>
+          <p>A daily focus and consistency app that helps users build habits, track streaks, and win each day with a simple priority-based system.</p>
+          <a href="https://annies-world.netlify.app" target="_blank" rel="noopener">View live site →</a>
+        </div>
+        <div class="card">
+          <h3>Goodtime Hub</h3>
+          <p>A geo-social discovery and utility platform connecting people nearby, featuring live map discovery, nightlife listings, and VTU services.</p>
+          <a href="https://goodtime-hub.vercel.app" target="_blank" rel="noopener">View live site →</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Writing</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>5ive Lives</h3>
+          <p><strong>Speculative Fiction Novel (Manuscript)</strong> — A supernatural reincarnation thriller set in Yeoville, Johannesburg. A young beatmaker shot in a gutter is sent back by a council of four living creatures to track down Abaddon, the Destroyer, across five lifetimes.</p>
+          <details>
+            <summary>Read an excerpt (Prologue: The First Death)</summary>
+            <p>“The water was brown. That is what I remember. Not the pain—the pain came later, or maybe it was there and I have chosen not to keep it. But the water was brown, and it was moving, and it was carrying a wrapper and a bottle cap and something that might have been a leaf or might have been a piece of paper, and it was going somewhere without me...”</p>
+          </details>
+          <a href="mailto:obopetini999@gmail.com?subject=5ive%20Lives%20Manuscript%20Request">Request full manuscript →</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p class="contact-line">Phone / WhatsApp: <a href="tel:09034331842">09034331842</a></p>
+      <p class="contact-line">Email: <a href="mailto:obopetini999@gmail.com">obopetini999@gmail.com</a></p>
+      <p class="contact-line">X (Twitter): <a href="https://x.com/goodtimeobop_99" target="_blank" rel="noopener">x.com/goodtimeobop_99</a></p>
+      <p class="contact-line">GitHub: <a href="https://github.com/Goodtime01" target="_blank" rel="noopener">github.com/Goodtime01</a></p>
+      <p class="contact-line">LinkedIn: <a href="https://www.linkedin.com/in/etini-obop" target="_blank" rel="noopener">linkedin.com/in/etini-obop</a></p>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Etini Obop
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
